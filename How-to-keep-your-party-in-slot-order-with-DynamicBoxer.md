@@ -19,6 +19,6 @@ You can confirm looking at the white text in each slave past #2
 If the order is wrong somehow, middle click to disband, left click again. if still wrong submit a bug report with
 `/dbox bug` from window #5 if #5 isn't the 5th one
 
-If you use blizzard raid frames, the following settings this are needed to keep in invite order instead of alphabetical:
+If you use blizzard raid frames, the following settings this are needed to keep in invite order instead of alphabetical ("Keep Groups Together" checked):
 
 ![image](https://user-images.githubusercontent.com/46745059/66275718-4c781580-e840-11e9-9cbe-3bcbd21f5dee.png)
