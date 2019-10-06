@@ -1,4 +1,4 @@
-Always want your tank first and healer second etc... you can do that with DynamicBoxer using the following setting on the option screen for ALL your windows:
+Always want your tank first and healer second etc... you can do that with [DynamicBoxer](https://www.curseforge.com/wow/addons/dynamicboxer) using the following setting on the option screen for ALL your windows:
 
 ![image](https://user-images.githubusercontent.com/46745059/66275315-29e3fd80-e83c-11e9-9ff4-b8e2ffef5dbb.png)
 
