@@ -8,7 +8,7 @@ Ema team settings
 
 ![image](https://user-images.githubusercontent.com/46745059/66275291-e7babc00-e83b-11e9-89cb-cfd92d08c60f.png)
 
-otherwise EMA interferes and accept too early
+otherwise EMA interferes and accepts too early (when not trying to keep party in order, dynamicboxer's auto invite accept is fastest anyway so it doesn't matter if both are trying to accept, but to get the right order, yet fast, it does)
 
 
 Then left click the dbox blue window to invite after all your characters are logged in
