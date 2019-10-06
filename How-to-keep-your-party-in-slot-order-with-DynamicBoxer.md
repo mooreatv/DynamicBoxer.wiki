@@ -12,3 +12,9 @@ otherwise EMA interferes and accept too early
 
 
 Then left click the dbox blue window to invite after all your characters are logged in
+
+You'll see a small (0.75 for the 5th character) pause in accepting the invite which keeps the party in order
+You can confirm looking at the white text in each slave past #2
+
+If the order is wrong somehow, middle click to disband, left click again. if still wrong submit a bug report with
+`/dbox bug` from window #5 if #5 isn't the 5th one
